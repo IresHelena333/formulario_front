@@ -6,102 +6,82 @@
     <title>Document</title>
 </head>
 <body>
-    <form id="meuFormulario">
-
-    <label>
-        Nome Completo:
-        <input type="text" id="nome" placeholder="Digite seu nome" required>
-    </label>
-
-    <br><br>
-
-    <label>
-        E-mail:
-        <input type="email" id="email" placeholder="Digite seu e-mail" required>
-    </label>
-
-    <br><br>
-
-    <label>
-        Telefone:
-        <input type="tel" id="telefone" placeholder="Digite seu telefone" required>
-    </label>
-
-    <br><br>
-
-    <label>
-        Idade:
-        <input type="number" id="idade" placeholder="Digite sua idade" required>
-    </label>
-
-    <br><br>
-
-    <label>
-        Data de Nascimento:
-        <input type="date" id="nascimento" required>
-    </label>
-
-    <br><br>
-
-    <label>
-        Curso:
-        <select id="curso" required>
-            <option value="">Selecione</option>
-            <option>Informática</option>
-            <option>Administração</option>
-            <option>Enfermagem</option>
-        </select>
-    </label>
-
-    <br><br>
-
-    <label>
-        <input type="radio" name="genero" value="Masculino" required>
-        Masculino
-    </label>
-
-    <label>
-        <input type="radio" name="genero" value="Feminino">
-        Feminino
-    </label>
-
-    <br><br>
-
-    <label>
-        <input type="checkbox" id="termos" required>
-        Aceito os termos de segurança
-    </label>
-
-    <br><br>
-
-    <button type="submit">Enviar</button>
-
-</form>
-
-<script>
-document.getElementById("meuFormulario").addEventListener("submit", function(event) {
-    event.preventDefault();
-
-    const nome = document.getElementById("nome").value;
-    const email = document.getElementById("email").value;
-    const telefone = document.getElementById("telefone").value;
-    const idade = document.getElementById("idade").value;
-    const nascimento = document.getElementById("nascimento").value;
-    const curso = document.getElementById("curso").value;
-    const genero = document.querySelector('input[name="genero"]:checked').value;
-    const termos = document.getElementById("termos").checked ? "Sim" : "Não";
-
-    alert(
-        "Nome: " + nome +
-        "\nE-mail: " + email +
-        "\nTelefone: " + telefone +
-        "\nIdade: " + idade +
-        "\nData de Nascimento: " + nascimento +
-        "\nCurso: " + curso +
-        "\nGênero: " + genero +
-        "\nAceitou os termos: " + termos
-    );
-});
-</script>
+    <header>
+        <h1>Formulario de Pesquisa</h1>
+    </header>
+    <main>
+        <form id="meuFormulario">
+    
+        <label>
+            Nome Completo:
+            <input type="text" id="nome" placeholder="Digite seu nome" required>
+        </label>
+    
+        <br><br>
+    
+        <label>
+            E-mail:
+            <input type="email" id="email" placeholder="Digite seu e-mail" required>
+        </label>
+    
+        <br><br>
+    
+        <label>
+            Telefone:
+            <input type="tel" id="telefone" placeholder="Digite seu telefone" required>
+        </label>
+    
+        <br><br>
+    
+        <label>
+            Idade:
+            <input type="number" id="idade" placeholder="Digite sua idade" required>
+        </label>
+    
+        <br><br>
+    
+        <label>
+            Data de Nascimento:
+            <input type="date" id="nascimento" required>
+        </label>
+    
+        <br><br>
+    
+        <label>
+            Curso:
+            <select id="curso" required>
+                <option value="">Selecione</option>
+                <option>Informática</option>
+                <option>Administração</option>
+                <option>Enfermagem</option>
+            </select>
+        </label>
+    
+        <br><br>
+    
+        <label>
+            <input type="radio" name="genero" value="Masculino" required>
+            Masculino
+        </label>
+    
+        <label>
+            <input type="radio" name="genero" value="Feminino">
+            Feminino
+        </label>
+    
+        <br><br>
+    
+        <label>
+            <input type="checkbox" id="termos" required>
+            Aceito os termos de segurança
+        </label>
+    
+        <br><br>
+    
+        <button type="submit">Enviar</button>
+    
+    </form>
+    </main>
+    <footer>© 2012 - 2026 | Formulario - Todos os direitos reservados</footer>
 </body>
 </html>
